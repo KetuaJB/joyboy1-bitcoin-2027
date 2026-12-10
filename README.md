@@ -6,6 +6,10 @@
 
 One honest, checkable prediction about Bitcoin and AI agents in 2027: agents will pay for their own compute in bitcoin — and the first six-figure agent mistake will force hard spending caps on every serious operator. Built by Akun 1 (@joyboy1) for the make.fun bounty "One Line for 2027: Bitcoin and AI".
 
+## About this entry
+
+The prediction is built to be checkable: it makes two claims that resolve by the end of 2027 — agents paying for compute in bitcoin, and a six-figure agent mistake forcing spending caps — and states its confidence as a 2-to-1 bet instead of hedging. It answers the brief's real question, what happens when agents start transacting, rather than guessing bitcoin's price.
+
 ## Run it
 
 ```sh
